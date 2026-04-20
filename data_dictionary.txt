@@ -1,0 +1,22 @@
+# Attributes for Airline_Delay_Cause datasets:
+1 year - The calendar year of the recorded flight operations (numeric: YYYY).
+2 month - The month corresponding to the data entry (numeric: 1-12).
+3 carrier - The airline’s IATA carrier code (categorical: 9E).
+4 carrier_name - Full official name of the airline (categorical: Endeavour Air Inc.).
+5 airport - The IATA airport code of the origin airport (categorical: ABE).
+6 airport_name - Full name of the origin airport, including city and state (categorical: Allentown/Bethlehem/Easton, PA: Lehigh Valley International).
+7 arr_flights - Total number of arrival flights operated in that month for the given airline–airport pair (numeric).
+8 arr_del15 - Number of arrival flights delayed by 15 minutes or more (numeric).
+9 carrier_ct - Count of flights delayed due to airline-related issues (numeric).
+10 weather_ct - Count of flights delayed because of significant weather conditions (numeric).
+11 nas_ct -  Count of flights delayed because of air-traffic-system delays (numeric).
+12 security_ct - Count of flights delayed because of security risks (numeric).
+13 late_aircraft_ct - Count of flights delayed because of late aircraft issues (numeric).
+14 arr_cancelled - Number of arrival flights cancelled (numeric).
+15 arr_diverted - Number of arrival flights diverted to another terminal (numeric).
+16 arr_delay - Number of arrival flights delayed (numeric).
+17 carrier_delay - Number of arrival flights delayed because of airline-related issues (numeric).
+18 weather_delay - Number of arrival flights delayed because of significant weather conditions (numeric).
+19 nas_delay - Number of arrival flights delayed because of air-traffic-system delays (numeric).
+20 security_delay - Number of arrival flights delayed because of security risks (numeric).
+21 late_aircraft_delay - Number of arrival flights delayed because of late aircraft issues (numeric).
